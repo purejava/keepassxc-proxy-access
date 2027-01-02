@@ -17,7 +17,7 @@ Add `keepassxc-proxy-access` as a dependency to your project.
 
 ## Gradle
 ```gradle
-implementation group: 'org.purejava', name: 'keepassxc-proxy-access', version: '1.3.2'
+implementation group: 'org.purejava', name: 'keepassxc-proxy-access', version: '1.3.3'
 ```
 ## Maven
 
@@ -25,7 +25,7 @@ implementation group: 'org.purejava', name: 'keepassxc-proxy-access', version: '
 <dependency>
     <groupId>org.purejava</groupId>
     <artifactId>keepassxc-proxy-access</artifactId>
-    <version>1.3.2</version>
+    <version>1.3.3</version>
 </dependency>
 ```
 
